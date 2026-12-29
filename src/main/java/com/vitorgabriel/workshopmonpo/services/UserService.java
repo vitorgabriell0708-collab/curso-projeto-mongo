@@ -40,4 +40,18 @@ public class UserService {
         repo.deleteById(id);
     }
 
+    public User update(User obj){
+        User newobj = findById(obj.getId());
+        updateData(newobj, obj);
+        return repo.save(newobj);
+    }
+
+
+    private void updateData(User newobj, User obj) {
+        newobj.setName(obj.getName());    
+        newobj.setEmail(obj.getEmail());
+    }
+
+   
+
 }
