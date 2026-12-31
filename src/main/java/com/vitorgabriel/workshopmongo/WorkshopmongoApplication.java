@@ -1,13 +1,13 @@
-package com.vitorgabriel.workshopmonpo;
+package com.vitorgabriel.workshopmongo;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class WorkshopmonpoApplication {
+public class WorkshopmongoApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(WorkshopmonpoApplication.class, args);
+		SpringApplication.run(WorkshopmongoApplication.class, args);
 	}
 
 }

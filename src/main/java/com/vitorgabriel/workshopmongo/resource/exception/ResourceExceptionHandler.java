@@ -1,11 +1,11 @@
-package com.vitorgabriel.workshopmonpo.resource.exception;
+package com.vitorgabriel.workshopmongo.resource.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ControllerAdvice;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 
-import com.vitorgabriel.workshopmonpo.services.exception.ObjectNotFoundException;
+import com.vitorgabriel.workshopmongo.services.exception.ObjectNotFoundException;
 
 import jakarta.servlet.http.HttpServletRequest;
 

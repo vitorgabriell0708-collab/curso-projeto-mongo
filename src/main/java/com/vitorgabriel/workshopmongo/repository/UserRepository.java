@@ -1,9 +1,9 @@
-package com.vitorgabriel.workshopmonpo.repository;
+package com.vitorgabriel.workshopmongo.repository;
 
 import org.springframework.data.mongodb.repository.MongoRepository;
 import org.springframework.stereotype.Repository;
 
-import com.vitorgabriel.workshopmonpo.domain.User;
+import com.vitorgabriel.workshopmongo.domain.User;
 
 @Repository
 public interface UserRepository extends MongoRepository<User, String>{

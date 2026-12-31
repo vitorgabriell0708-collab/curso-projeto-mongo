@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmonpo.resource;
+package com.vitorgabriel.workshopmongo.resource;
 
 import java.net.URI;
 import java.util.List;
@@ -16,10 +16,10 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 
-import com.vitorgabriel.workshopmonpo.domain.Post;
-import com.vitorgabriel.workshopmonpo.domain.User;
-import com.vitorgabriel.workshopmonpo.dto.UserDTO;
-import com.vitorgabriel.workshopmonpo.services.UserService;
+import com.vitorgabriel.workshopmongo.domain.Post;
+import com.vitorgabriel.workshopmongo.domain.User;
+import com.vitorgabriel.workshopmongo.dto.UserDTO;
+import com.vitorgabriel.workshopmongo.services.UserService;
 
 @RestController
 @RequestMapping(value = "/users")

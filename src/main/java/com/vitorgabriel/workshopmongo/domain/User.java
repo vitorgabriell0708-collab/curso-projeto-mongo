@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmonpo.domain;
+package com.vitorgabriel.workshopmongo.domain;
 
 import java.io.Serializable;
 import java.util.ArrayList;

@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmonpo.resource.exception;
+package com.vitorgabriel.workshopmongo.resource.exception;
 
 import java.io.Serializable;
 

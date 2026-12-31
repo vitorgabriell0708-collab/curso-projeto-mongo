@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmonpo.config;
+package com.vitorgabriel.workshopmongo.config;
 
 import java.text.SimpleDateFormat;
 import java.util.Arrays;
@@ -8,12 +8,12 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Configuration;
 
-import com.vitorgabriel.workshopmonpo.domain.Post;
-import com.vitorgabriel.workshopmonpo.domain.User;
-import com.vitorgabriel.workshopmonpo.dto.AuthorDTO;
-import com.vitorgabriel.workshopmonpo.dto.CommentDTO;
-import com.vitorgabriel.workshopmonpo.repository.PostRepository;
-import com.vitorgabriel.workshopmonpo.repository.UserRepository;
+import com.vitorgabriel.workshopmongo.domain.Post;
+import com.vitorgabriel.workshopmongo.domain.User;
+import com.vitorgabriel.workshopmongo.dto.AuthorDTO;
+import com.vitorgabriel.workshopmongo.dto.CommentDTO;
+import com.vitorgabriel.workshopmongo.repository.PostRepository;
+import com.vitorgabriel.workshopmongo.repository.UserRepository;
 
 @Configuration
 public class Instantiation implements CommandLineRunner {

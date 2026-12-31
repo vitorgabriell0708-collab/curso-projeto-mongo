@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmonpo.services;
+package com.vitorgabriel.workshopmongo.services;
 
 import java.util.List;
 
@@ -6,10 +6,10 @@ import java.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.vitorgabriel.workshopmonpo.domain.User;
-import com.vitorgabriel.workshopmonpo.dto.UserDTO;
-import com.vitorgabriel.workshopmonpo.repository.UserRepository;
-import com.vitorgabriel.workshopmonpo.services.exception.ObjectNotFoundException;
+import com.vitorgabriel.workshopmongo.domain.User;
+import com.vitorgabriel.workshopmongo.dto.UserDTO;
+import com.vitorgabriel.workshopmongo.repository.UserRepository;
+import com.vitorgabriel.workshopmongo.services.exception.ObjectNotFoundException;
 
 @Service
 public class UserService {

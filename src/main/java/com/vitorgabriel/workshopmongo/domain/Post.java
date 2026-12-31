@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmonpo.domain;
+package com.vitorgabriel.workshopmongo.domain;
 
 import java.io.Serializable;
 import java.util.ArrayList;
@@ -8,8 +8,8 @@ import java.util.List;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-import com.vitorgabriel.workshopmonpo.dto.AuthorDTO;
-import com.vitorgabriel.workshopmonpo.dto.CommentDTO;
+import com.vitorgabriel.workshopmongo.dto.AuthorDTO;
+import com.vitorgabriel.workshopmongo.dto.CommentDTO;
 
 
 @Document

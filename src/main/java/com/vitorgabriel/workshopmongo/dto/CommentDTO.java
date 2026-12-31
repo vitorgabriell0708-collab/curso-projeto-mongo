@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmonpo.dto;
+package com.vitorgabriel.workshopmongo.dto;
 
 import java.io.Serializable;
 import java.util.Date;

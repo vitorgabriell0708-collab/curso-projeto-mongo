@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmonpo.services.exception;
+package com.vitorgabriel.workshopmongo.services.exception;
 
 public class ObjectNotFoundException extends RuntimeException {
     private static final long serialVersionUID = 1L;
