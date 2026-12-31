@@ -1,0 +1,23 @@
+package com.vitorgabriel.workshopmonpo.services;
+
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.vitorgabriel.workshopmonpo.domain.Post;
+import com.vitorgabriel.workshopmonpo.repository.PostRepository;
+import com.vitorgabriel.workshopmonpo.services.exception.ObjectNotFoundException;
+
+@Service
+public class PostService {
+    
+     @Autowired
+    private PostRepository repo;
+
+    public Post findById(String id){
+       Optional<Post> obj = repo.findById(id);
+       return obj.orElseThrow(() -> new ObjectNotFoundException("Objeto não encontradp"));
+    }
+
+}
