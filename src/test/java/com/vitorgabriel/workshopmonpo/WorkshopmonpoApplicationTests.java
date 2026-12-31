@@ -1,4 +1,4 @@
-package com.vitorgabriel.workshopmongo;
+package com.vitorgabriel.workshopmonpo;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
